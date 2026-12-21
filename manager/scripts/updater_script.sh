@@ -1,0 +1,1 @@
+# MidoriSU installer/uninstaller script
